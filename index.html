@@ -57,8 +57,8 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font: .875rem/1.58 ui-monospace,
 .density .paper{grid-template-columns:4.7rem minmax(0,1fr) 7.3rem}
 /* Folio */
 .folio{--bg:#faf8f3;--ink:#2f2420;--text:#443d36;--soft:#6b6259;--rule:#dbd4c8;--accent:#883931}
-.folio .page{max-width:53rem}
-.folio .intro{display:grid;grid-template-columns:26% minmax(0,1fr);align-items:center;gap:7%;padding:clamp(2.2rem,5.5vw,4.25rem) 0 clamp(2.2rem,4.8vw,3.4rem)}
+.folio .page{width:90%;max-width:60rem}
+.folio .intro{display:grid;grid-template-columns:min(26%,13.25rem) minmax(0,1fr);align-items:center;gap:7%;padding:clamp(2.2rem,5.5vw,4.25rem) 0 clamp(2.2rem,4.8vw,3.4rem)}
 .folio .photo{display:block;width:100%;border-radius:50%;cursor:zoom-in}
 .folio .photo img{border-radius:50%}
 .portrait-view{padding:0;border:0;background:transparent;overflow:visible}
@@ -73,7 +73,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font: .875rem/1.58 ui-monospace,
 .folio .contact{justify-content:flex-start;font-size:.985rem;gap:.8rem}
 .folio h2{justify-content:center;color:var(--accent);font:500 .87rem/1.5 var(--sans);text-transform:uppercase;letter-spacing:.155em}
 .folio h2:before{content:"";height:1px;flex:1;background:var(--rule)}
-.folio h3{font:400 1.59rem/1.2 var(--serif);letter-spacing:-.018em;text-wrap:pretty;margin-bottom:.51rem}
+.folio h3{font:400 clamp(1.4rem,2.45vw,1.59rem)/1.22 var(--serif);letter-spacing:-.018em;text-wrap:wrap;margin-bottom:.51rem;overflow-wrap:break-word}
 .folio .paper{grid-template-columns:4.45rem minmax(0,1fr);gap:.55rem .95rem;padding:1.65rem 0 1.5rem}
 .folio .access{grid-column:2;justify-content:start;margin:-.35rem 0 -.5rem}
 .folio time{font:1.36rem/1.28 var(--serif);color:var(--accent)}
@@ -147,14 +147,13 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font: .875rem/1.58 ui-monospace,
 .schools p+p{margin-top:.92rem}
 .details .contact{justify-content:flex-start;gap:.8rem}
 .details .mailcopy,.folio .details .mailcopy{position:static;margin:0;min-height:1.9rem}
-.folio .bio{line-height:1.65;margin-top:.85rem;text-wrap:balance}
+.folio .bio{line-height:1.65;margin-top:.85rem;text-wrap:pretty}
 .folio .contact-section{display:flex;align-items:center;flex-wrap:wrap;gap:.2rem 1rem;margin-top:1rem}
 .folio .contact-section h2{display:block;font:500 .83rem/1.4 var(--sans);text-transform:uppercase;letter-spacing:.1em;color:var(--accent)}
 .folio .mailcopy{min-height:1.9rem}
 .folio .details{gap:1.9rem 2.5rem;grid-template-columns:1.8fr 1fr}
 .folio .details p{font-size:.95rem}
 .folio .schools,.folio .research{border-top:1px solid var(--rule);padding-top:1.25rem}
-.folio .paper h3{text-wrap:balance}
 .density .contact-section{display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
 .density .contact-section h2{margin:0}
 .density .intro{padding-bottom:2.1rem}
